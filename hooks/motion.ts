@@ -1,0 +1,1 @@
+export const motion={x:0,y:0,scroll:0,velocity:0,drag:0,dragging:false,reduced:false};
